@@ -1,0 +1,50 @@
+export const theme = {
+  colors: {
+    // CMAS Brand Colors from Figma
+    primary: '#005882',
+    secondary: '#0093D8',
+    tertiary: '#00334C',
+    accent: '#026795',
+    success: '#16a34a',
+    warning: '#eab308',
+    error: '#dc2626',
+    background: '#ffffff',
+    surface: '#f8fafc',
+    text: '#333333',
+    textSecondary: '#666666',
+    textLight: '#CCCCCC',
+    border: '#DDDDDD',
+    white: '#ffffff',
+    black: '#000000',
+  },
+  spacing: {
+    xs: 4,
+    sm: 8,
+    md: 16,
+    lg: 24,
+    xl: 32,
+    xxl: 48,
+  },
+  fonts: {
+    // Poppins font family - exact names from @expo-google-fonts/poppins
+    regular: 'Poppins_400Regular',
+    medium: 'Poppins_500Medium',
+    semiBold: 'Poppins_600SemiBold',
+    bold: 'Poppins_700Bold',
+  },
+  fontSizes: {
+    xs: 12,
+    sm: 14,
+    md: 16,
+    lg: 18,
+    xl: 20,
+    xxl: 24,
+    xxxl: 32,
+  },
+  borderRadius: {
+    sm: 4,
+    md: 8,
+    lg: 12,
+    xl: 16,
+  },
+};
