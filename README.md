@@ -63,9 +63,10 @@ npx expo start
 - **Contraseña**: demo123
 
 ### Openpay Sandbox
-- **Merchant ID**: md8qq3v6bj8hxyyacgwr
-- **Private Key**: sk_9b1a63707ef74840b24ec926e22e30f8
-- **Public Key**: pk_08f6dccd0007476e8bf6ef98e2154cd8
+⚠️ **CONFIGURACIÓN REQUERIDA**: Para usar la integración con Openpay, necesitas configurar tus propias credenciales:
+1. Regístrate en [Openpay Dashboard](https://dashboard.openpay.mx/)
+2. Obtén tus credenciales de sandbox
+3. Configúralas en el archivo `.env` (ver `.env.example` para referencia)
 
 ---
 
