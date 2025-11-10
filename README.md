@@ -53,20 +53,6 @@ npm install
 # Iniciar Expo
 npx expo start
 ```
-
----
-
-## 🔧 Configuración
-
-### Credenciales Demo
-- **Email**: demo@cmas.com  
-- **Contraseña**: demo123
-
-### Openpay Sandbox
-- **Merchant ID**: md8qq3v6bj8hxyyacgwr
-- **Private Key**: sk_9b1a63707ef74840b24ec926e22e30f8
-- **Public Key**: pk_08f6dccd0007476e8bf6ef98e2154cd8
-
 ---
 
 ## 🧪 Endpoints Disponibles
